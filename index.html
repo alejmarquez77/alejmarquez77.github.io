@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Alejandro Marquez's engineering portfolio: design, simulation, and project work.">
+  <title>Alejandro Marquez | Engineering Portfolio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101418;
+      --card: #192027;
+      --text: #edf2f7;
+      --muted: #b0bdca;
+      --accent: #72d6bd;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+    .container { width: min(1050px, 90%); margin: auto; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 24px 0;
+      border-bottom: 1px solid #303942;
+    }
+    nav a { color: var(--text); text-decoration: none; }
+    nav .links { display: flex; gap: 24px; }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    header { padding: 100px 0 80px; }
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.1;
+      letter-spacing: -2px;
+      margin: 20px 0;
+    }
+    h2 { font-size: 30px; margin-bottom: 24px; }
+    h3 { font-size: 22px; margin-top: 0; }
+    p { color: var(--muted); }
+    header p { max-width: 630px; font-size: 19px; }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 22px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #101418;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .button:hover { background: #a0e9d8; color: #101418; }
+    section { padding: 32px 0 56px; scroll-margin-top: 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 20px;
+    }
+    article {
+      background: var(--card);
+      padding: 28px;
+      border: 1px solid #303942;
+      border-radius: 12px;
+    }
+    .number { color: var(--accent); font-size: 14px; }
+    .tag {
+      display: inline-block;
+      margin: 6px 4px 0 0;
+      padding: 4px 10px;
+      border: 1px solid #40505d;
+      border-radius: 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    #about p { max-width: 740px; }
+    footer {
+      padding: 28px 0;
+      border-top: 1px solid #303942;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav aria-label="Main navigation">
+      <a href="#" aria-label="Alejandro Marquez home"><strong>AM.</strong></a>
+      <div class="links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/alejmarquez77">GitHub</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="eyebrow">Engineering Portfolio</div>
+      <h1>Alejandro<br>Marquez.</h1>
+      <p>
+        Exploring engineering through design, simulation,
+        and hands-on projects.
+      </p>
+      <a class="button" href="#projects">Explore my projects &darr;</a>
+    </header>
+
+    <main>
+      <section id="projects">
+        <h2>Selected projects</h2>
+        <div class="grid">
+          <article>
+            <p class="number">01 / Turbomachinery</p>
+            <h3>Turbine Design &amp; CFD</h3>
+            <p>
+              Turbine blade geometry and flow analysis, exploring
+              how design choices affect aerodynamic performance.
+            </p>
+            <span class="tag">CAD</span>
+            <span class="tag">CFD</span>
+            <span class="tag">MATLAB</span>
+          </article>
+
+          <article>
+            <p class="number">02 / Materials &amp; Design</p>
+            <h3>Composites Design Lab</h3>
+            <p>
+              Composite engineering work connecting material
+              selection, structural design, and manufacturing.
+            </p>
+            <span class="tag">Composites</span>
+            <span class="tag">Manufacturing</span>
+          </article>
+
+          <article>
+            <p class="number">03 / Structural Mechanics</p>
+            <h3>Structural &amp; Buckling Analysis</h3>
+            <p>
+              Finite element analysis to investigate deformation,
+              structural stability, and the effects of geometry.
+            </p>
+            <span class="tag">ANSYS</span>
+            <span class="tag">FEA</span>
+            <span class="tag">Buckling</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About me</h2>
+        <p>
+          I’m Alejandro Maarquez, an engineering student interested in
+          understanding how things work and improving how they
+          perform. My projects bring together computer-aided
+          design, numerical analysis, and practical engineering.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      Alejandro Marquez &middot; Engineering Portfolio
+    </footer>
+  </div>
+</body>
+</html>
