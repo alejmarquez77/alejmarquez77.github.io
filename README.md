@@ -48,15 +48,19 @@ within **0.5%** of the analytical predictions.
 <img width="581" height="253" alt="image" src="https://github.com/user-attachments/assets/c16c76f7-cc8b-4332-b4de-d9d6a7f84e63" />
 <img width="572" height="260" alt="image" src="https://github.com/user-attachments/assets/cee74b18-bf35-446f-a55e-c21098f292cd" />
 
-#### Stator CFD — Mean Radius
+#### Rotor CFD — Mean Radius
 
-The stator accelerates and directs the flow into the rotor.
-These results show Mach number, static pressure, entropy,
-velocity vectors, and blade-surface pressure loading.
+The rotor extracts energy from the flow to produce shaft
+power. These results show the blade-passage flow fields
+and the pressure difference between the blade surfaces
+that contributes to torque.
 
-CFD predicted a discharge angle of **20.61°**, compared with
-the **20.56°** MATLAB target, with velocity components
-within **0.5%** of the analytical predictions.
+At the mean radius, CFD relative velocities were within **0.5%**
+at the inlet and **3.33%** at the outlet compared with MATLAB
+predictions. Relative flow angles agreed within **0.2°**.
+Scaled mass flow was **2.50% higher**, torque **6.03% higher**,
+and Euler specific work approximately **3.45% higher** than
+the meanline predictions.
 
 <img width="580" height="259" alt="image" src="https://github.com/user-attachments/assets/c83ea1d8-e76a-472f-8d7e-b50ac6b412ea" />
 <img width="578" height="256" alt="image" src="https://github.com/user-attachments/assets/6b30d89a-cd19-40a8-8144-500254a878ac" />
