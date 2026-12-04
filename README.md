@@ -7,8 +7,11 @@ engineering process, and technical results.
 ## Projects
 
 ### Single-Stage Oxidizer Pump Turbine
-**AME 415 · Fall 2026 · Team Project**
+**AME 415 · Fall 2026 **
 
+- **Role:** Contributed across all stages of the turbine design,
+  with primary responsibility for MATLAB coding and CFD analysis
+  of the stator and rotor sections.
 - **Software:** MATLAB, Siemens STAR-CCM+
 - **Goal:** Design a hydrogen-driven turbine to deliver at least
   3,100 HP at 10,000 rpm while satisfying hub discharge-angle,
