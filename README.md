@@ -6,7 +6,7 @@ engineering process, and technical results.
 
 ## Projects
 
-### Single-Stage Oxidizer Pump Turbine
+### Single-Stage Oxidizer Turbine
 **AME 415 · Fall 2026 **
 
 - **Role:** Contributed across all stages of the turbine design,
