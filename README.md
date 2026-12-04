@@ -1,2 +1,33 @@
-# alejmarquez77.github.io
-Alejandro Marquez - Engineering Portfolio 
+# Alejandro Marquez | Engineering Portfolio
+
+Welcome! I’m an engineering student interested in design, simulation,
+and performance analysis. This portfolio showcases my projects,
+engineering process, and technical results.
+
+## Projects
+
+### Single-Stage Oxidizer Pump Turbine
+**AME 415 · Fall 2026 · Team Project**
+
+- **Software:** MATLAB, Siemens STAR-CCM+
+- **Goal:** Design a hydrogen-driven turbine to deliver at least
+  3,100 HP at 10,000 rpm while satisfying hub discharge-angle,
+  rotor-turning, and reaction constraints.
+- **Design process:** Developed a meanline design and hub, mean,
+  and tip velocity triangles. Defined airfoil geometry for an
+  80-vane stator and an 85-blade rotor, then compared analytical
+  predictions with six two-dimensional CFD section analyses.
+- **Skills developed:** Turbomachinery design, velocity-triangle
+  analysis, airfoil development, CFD simulation, pressure-loading
+  interpretation, and analytical-to-CFD performance comparison.
+- **Results:** Meanline analysis predicted 3,450 HP—11.30% above
+  the requirement—with 90.83% total-to-total efficiency.
+  CFD power estimates ranged from 3,697 to 3,827 HP using
+  Euler-work and torque-based calculations.
+- **Design verification:** All three meanline hub constraints
+  were satisfied: nozzle discharge angle ≥ 18°, rotor turning
+  ≤ 110°, and positive reaction.
+- **Further verification:** Mesh independence, torque and mass-flow
+  reconciliation, and three-dimensional CFD verification remain
+  before manufacturing.
+
