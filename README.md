@@ -36,7 +36,9 @@ engineering process, and technical results.
 
 <img width="578" height="255" alt="image" src="https://github.com/user-attachments/assets/b278f9b4-8d62-4b5e-93ea-6a7e44228a82" />
 <img width="581" height="253" alt="image" src="https://github.com/user-attachments/assets/c16c76f7-cc8b-4332-b4de-d9d6a7f84e63" />
+<img width="572" height="260" alt="image" src="https://github.com/user-attachments/assets/cee74b18-bf35-446f-a55e-c21098f292cd" />
 
 <img width="580" height="259" alt="image" src="https://github.com/user-attachments/assets/c83ea1d8-e76a-472f-8d7e-b50ac6b412ea" />
 <img width="578" height="256" alt="image" src="https://github.com/user-attachments/assets/6b30d89a-cd19-40a8-8144-500254a878ac" />
+<img width="571" height="259" alt="image" src="https://github.com/user-attachments/assets/7fbe5f51-10de-4cc4-802a-3a47f132000e" />
 
