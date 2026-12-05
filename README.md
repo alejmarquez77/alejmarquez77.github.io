@@ -66,3 +66,54 @@ the meanline predictions.
 <img width="578" height="256" alt="image" src="https://github.com/user-attachments/assets/6b30d89a-cd19-40a8-8144-500254a878ac" />
 <img width="571" height="259" alt="image" src="https://github.com/user-attachments/assets/7fbe5f51-10de-4cc4-802a-3a47f132000e" />
 
+---
+
+### Natural-Fiber Composite Beam Research
+**Fall 2026 · Team Research Project · In Progress**
+
+- **Role:** Led CAD development and finite element analysis,
+  contributing to laminate modeling, structural simulations,
+  and comparison of baseline and reinforced designs.
+- **Software:** ANSYS, Siemens NX
+- **Goal:** Develop a lightweight natural-fiber composite beam
+  for three-point bending, investigating how fiber orientation
+  and localized reinforcement affect stiffness and buckling
+  resistance.
+- **Design process:** Combined 0°/90° and ±45° reinforcement
+  to support bending and shear loads. Used predicted buckling
+  locations to guide the placement of additional support plies,
+  then compared both designs under equivalent loading and
+  support conditions.
+- **Skills developed:** Composite laminate design, CAD surface
+  modeling, finite element analysis, contact modeling, mesh
+  refinement, failure-index interpretation, and eigenvalue
+  buckling analysis.
+- **Preliminary simulation results:** Localized reinforcement
+  reduced maximum deformation by **8.96%**, from **0.47803 in**
+  to **0.43522 in**, and increased the predicted eigenvalue
+  buckling load multiplier by **20.64%**.
+- **Further verification:** Investigate elevated failure indices
+  near support contacts and resolve laminate mass calculations
+  before assessing strength-to-weight performance. Physical
+  three-point bending tests are planned to evaluate the
+  simulation predictions.
+
+#### Composite Layup and Reinforcement Design
+<img width="279" height="263" alt="image" src="https://github.com/user-attachments/assets/6748e067-ec0e-4483-bbd4-26fc0bdf113a" />
+<img width="230" height="258" alt="image" src="https://github.com/user-attachments/assets/392b8b62-7f48-4478-b3a5-7c7c03be9678" />
+
+The laminate combines longitudinal reinforcement for bending
+with ±45° plies for shear transfer. Added 0°/90° support plies
+target predicted instability regions while improving handling
+during layup.
+
+#### Structural Analysis — Baseline vs. Reinforced Design
+
+Under equivalent simulated loading, the reinforced design
+showed lower bending deformation and a higher buckling load
+multiplier. These preliminary improvements guide further
+design refinement; experimental validation remains planned.
+<img width="466" height="241" alt="image" src="https://github.com/user-attachments/assets/9ef0d32f-7b6e-4e0a-813f-09b8d89f4bba" />
+<img width="464" height="244" alt="image" src="https://github.com/user-attachments/assets/c4edef39-48cd-4a06-9c0a-9b9e427287e8" />
+<img width="464" height="239" alt="image" src="https://github.com/user-attachments/assets/c6e284a9-875f-4f35-9c11-64e7a4fbb85b" />
+
