@@ -127,3 +127,47 @@ simulation predictions.
 <img width="464" height="244" alt="image" src="https://github.com/user-attachments/assets/c4edef39-48cd-4a06-9c0a-9b9e427287e8" />
 <img width="464" height="239" alt="image" src="https://github.com/user-attachments/assets/c6e284a9-875f-4f35-9c11-64e7a4fbb85b" />
 
+---
+
+### Composite Pickleball Paddle Design
+**SAMPE 2027 · Manufacturing in Progress**
+
+- **Role:** Led CAD development and contributed to the design
+  concept, translating preliminary sizing into paddle geometry
+  for structural analysis and manufacturing.
+- **Software:** CAD modeling; team analysis using MATLAB and ANSYS.
+- **Goal:** Develop a lightweight composite sandwich paddle
+  with controlled bending stiffness for the SAMPE competition.
+- **Design process:** Developed paddle geometry incorporating
+  composite face sheets and a **6.5 mm polypropylene honeycomb
+  core**. Coordinated with teammates to evaluate dimensions,
+  laminate construction, and structural response.
+- **Skills developed:** CAD modeling, composite sandwich design,
+  design iteration, and collaboration between analytical,
+  simulation, and manufacturing workflows.
+- **Preliminary simulation results:** Team ANSYS analysis predicted
+  **0.0626 in maximum deformation** under approximately
+  **43.84 lbf**, with a maximum **inverse reserve factor of 0.848**
+  for the modeled load case.
+- **Current status:** Manufacturing is in progress. Further
+  verification includes material properties, mesh convergence,
+  representative support conditions, and physical testing.
+
+#### Paddle Geometry and Sandwich Construction
+
+The design combines composite face sheets with a lightweight
+honeycomb core to provide bending stiffness while limiting mass.
+CAD development translated preliminary dimensions into geometry
+for structural evaluation and manufacturing.
+
+<img width="104" height="84" alt="image" src="https://github.com/user-attachments/assets/dae49340-1285-41b9-acc2-043de756fce6" />
+
+#### Structural Analysis
+
+Team ANSYS simulations evaluated deformation and laminate
+failure response. These preliminary predictions will be
+compared with physical testing of the manufactured paddle.
+
+<img width="303" height="131" alt="image" src="https://github.com/user-attachments/assets/9566f105-2408-42c2-8a4f-8c1675d92453" />
+<img width="344" height="164" alt="image" src="https://github.com/user-attachments/assets/6cf0c5f1-18c2-4f4e-b050-dd889607fc7b" />
+
