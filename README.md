@@ -171,3 +171,50 @@ compared with physical testing of the manufactured paddle.
 <img width="303" height="131" alt="image" src="https://github.com/user-attachments/assets/9566f105-2408-42c2-8a4f-8c1675d92453" />
 <img width="344" height="164" alt="image" src="https://github.com/user-attachments/assets/6cf0c5f1-18c2-4f4e-b050-dd889607fc7b" />
 
+
+---
+
+### Experimental Nozzle Geometry and Airflow Efficiency
+**Team Experimental Project**
+
+- **Role:** Contributed to nozzle CAD design, experimental testing,
+  and computational fluid dynamics (CFD) analysis to investigate
+  how nozzle geometry affects airflow performance.
+- **Goal:** Investigate how linear, sinusoidal, and quadratic
+  nozzle geometries affect the electrical power needed to
+  achieve comparable exit velocities.
+- **Equipment:** Hairdryer airflow source, variable transformer
+  (variac), electrical power meter, and Pitot tube.
+- **Experimental method:** Measured power requirements at target
+  exit velocities of approximately **9, 12, and 14 m/s**.
+  Traversed the downstream flow at **1, 5, and 6 nozzle
+  diameters** to characterize velocity profiles and jet decay.
+- **Analysis:** Applied a control-volume momentum balance to
+  estimate effective system-level losses. Compared electrical
+  power per unit volumetric flow to evaluate airflow efficiency.
+- **Skills developed:** Experimental fluid mechanics, Pitot-tube
+  measurements, uncertainty analysis, control-volume analysis,
+  and interpretation of turbulent jet behavior.
+- **Results:** The quadratic nozzle required the least electrical
+  power at all three target velocities. Near **9 m/s**, it used
+  **65.3 ± 0.4 W**, compared with **87 ± 1 W** for the linear
+  nozzle—approximately **25% less power**.
+- **Airflow efficiency:** At the lowest-speed test condition,
+  the quadratic nozzle achieved a specific power of
+  **1,322 ± 8 J/m³**, compared with **1,640 ± 20 J/m³**
+  for the linear nozzle. Lower specific power indicates less
+  electrical energy required per unit volume of airflow.
+
+
+#### Nozzle Geometries and Experimental Setup
+
+Three nozzle profiles with a common **44 mm outlet diameter**
+were compared. Electrical input was adjusted to obtain similar
+centerline exit velocities for each geometry.
+  
+#### Power Requirements and Flow Characteristics
+
+The quadratic nozzle consistently required less electrical
+power than the linear and sinusoidal designs at comparable
+exit velocities. Downstream velocity measurements also showed
+differences in jet spreading and centerline velocity decay.
