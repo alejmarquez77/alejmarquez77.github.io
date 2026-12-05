@@ -107,12 +107,21 @@ with ±45° plies for shear transfer. Added 0°/90° support plies
 target predicted instability regions while improving handling
 during layup.
 
-#### Structural Analysis — Baseline vs. Reinforced Design
+#### Structural Analysis — Reinforced Design
 
-Under equivalent simulated loading, the reinforced design
-showed lower bending deformation and a higher buckling load
-multiplier. These preliminary improvements guide further
-design refinement; experimental validation remains planned.
+ANSYS results show total deformation (top left), equivalent
+stress (top right), and inverse reserve factor (bottom left).
+
+Compared with the baseline under equivalent simulated loading,
+localized reinforcement reduced maximum deformation by **8.96%**,
+from **0.47803 in to 0.43522 in**. Peak equivalent stress decreased
+by **0.52%**, while maximum inverse reserve factor decreased by
+**1.55%**.
+
+Elevated failure indices remain concentrated near the support
+contacts and require further investigation. Manufacturing is
+in progress, with physical testing planned to evaluate the
+simulation predictions.
 
 <img width="466" height="241" alt="image" src="https://github.com/user-attachments/assets/9ef0d32f-7b6e-4e0a-813f-09b8d89f4bba" />
 <img width="464" height="244" alt="image" src="https://github.com/user-attachments/assets/c4edef39-48cd-4a06-9c0a-9b9e427287e8" />
