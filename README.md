@@ -69,7 +69,7 @@ the meanline predictions.
 ---
 
 ### Natural-Fiber Composite Beam Research
-**Fall 2026 · Team Research Project · In Progress**
+**Fall 2026 · In Progress**
 
 - **Role:** Led CAD development and finite element analysis,
   contributing to laminate modeling, structural simulations,
@@ -92,12 +92,12 @@ the meanline predictions.
   reduced maximum deformation by **8.96%**, from **0.47803 in**
   to **0.43522 in**, and increased the predicted eigenvalue
   buckling load multiplier by **20.64%**.
-- **Further verification:** Investigate elevated failure indices
-  near support contacts and resolve laminate mass calculations
-  before assessing strength-to-weight performance. Physical
-  three-point bending tests are planned to evaluate the
-  simulation predictions.
-
+- **Current status and further verification:** Manufacturing is
+  in progress. Investigate elevated failure indices near support
+  contacts and resolve laminate mass calculations before assessing
+  strength-to-weight performance. Physical three-point bending
+  tests are planned to evaluate the simulation predictions.
+  
 #### Composite Layup and Reinforcement Design
 <img width="279" height="263" alt="image" src="https://github.com/user-attachments/assets/6748e067-ec0e-4483-bbd4-26fc0bdf113a" />
 <img width="230" height="258" alt="image" src="https://github.com/user-attachments/assets/392b8b62-7f48-4478-b3a5-7c7c03be9678" />
@@ -113,6 +113,7 @@ Under equivalent simulated loading, the reinforced design
 showed lower bending deformation and a higher buckling load
 multiplier. These preliminary improvements guide further
 design refinement; experimental validation remains planned.
+
 <img width="466" height="241" alt="image" src="https://github.com/user-attachments/assets/9ef0d32f-7b6e-4e0a-813f-09b8d89f4bba" />
 <img width="464" height="244" alt="image" src="https://github.com/user-attachments/assets/c4edef39-48cd-4a06-9c0a-9b9e427287e8" />
 <img width="464" height="239" alt="image" src="https://github.com/user-attachments/assets/c6e284a9-875f-4f35-9c11-64e7a4fbb85b" />
