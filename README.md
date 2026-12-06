@@ -217,8 +217,11 @@ centerline exit velocities for each geometry.
   
 #### Power Requirements and Flow Characteristics
 <img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/f91d4a43-1c57-41a6-ad82-6d7dcc134412" />
+
 <img width="301" height="173" alt="image" src="https://github.com/user-attachments/assets/6a8f7ca0-ab1b-456d-bbe2-c1dc6d1ba3e4" />
+
 <img width="680" height="347" alt="image" src="https://github.com/user-attachments/assets/21eff5ad-9527-455b-b2bf-3bf0df0590ae" />
+
 <img width="311" height="180" alt="image" src="https://github.com/user-attachments/assets/e214927e-caa4-426e-b064-db8a6eea5ebb" />
 
 The quadratic nozzle consistently required less electrical
