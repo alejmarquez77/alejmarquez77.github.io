@@ -207,6 +207,7 @@ compared with physical testing of the manufactured paddle.
 
 
 #### Nozzle Geometries and Experimental Setup
+<img width="262" height="175" alt="image" src="https://github.com/user-attachments/assets/aba5d3d4-8130-4ce4-b22f-5ade6f516ec8" />
 <img width="664" height="392" alt="image" src="https://github.com/user-attachments/assets/01512ed7-43ce-4205-bc20-9cba135d6fda" />
 <img width="959" height="489" alt="image" src="https://github.com/user-attachments/assets/3a84a44c-cddc-4e08-9a98-62d7150be3b5" />
 
@@ -215,6 +216,10 @@ were compared. Electrical input was adjusted to obtain similar
 centerline exit velocities for each geometry.
   
 #### Power Requirements and Flow Characteristics
+<img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/f91d4a43-1c57-41a6-ad82-6d7dcc134412" />
+<img width="301" height="173" alt="image" src="https://github.com/user-attachments/assets/6a8f7ca0-ab1b-456d-bbe2-c1dc6d1ba3e4" />
+<img width="680" height="347" alt="image" src="https://github.com/user-attachments/assets/21eff5ad-9527-455b-b2bf-3bf0df0590ae" />
+<img width="311" height="180" alt="image" src="https://github.com/user-attachments/assets/e214927e-caa4-426e-b064-db8a6eea5ebb" />
 
 The quadratic nozzle consistently required less electrical
 power than the linear and sinusoidal designs at comparable
