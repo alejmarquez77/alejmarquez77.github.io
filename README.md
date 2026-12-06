@@ -207,7 +207,6 @@ compared with physical testing of the manufactured paddle.
 
 
 #### Nozzle Geometries and Experimental Setup
-<img width="262" height="175" alt="image" src="https://github.com/user-attachments/assets/aba5d3d4-8130-4ce4-b22f-5ade6f516ec8" />
 <img width="664" height="392" alt="image" src="https://github.com/user-attachments/assets/01512ed7-43ce-4205-bc20-9cba135d6fda" />
 <img width="959" height="489" alt="image" src="https://github.com/user-attachments/assets/3a84a44c-cddc-4e08-9a98-62d7150be3b5" />
 
