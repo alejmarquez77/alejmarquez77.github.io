@@ -213,12 +213,21 @@ compared with physical testing of the manufactured paddle.
 Three nozzle profiles with a common **44 mm outlet diameter**
 were compared. Electrical input was adjusted to obtain similar
 centerline exit velocities for each geometry.
-  
+
+#### CFD Analysis — Nozzle Flow Comparison
+<img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/9abcf79e-87cc-4cfa-a835-ef41d1a43918" />
+<img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/82195288-197d-4187-a587-b693f73ccad5" />
+<img width="350" height="200" alt="image" src="https://github.com/user-attachments/assets/8f9585bc-8c7b-42d8-a6ca-b9f8abfad28c" />
+
+Velocity contours illustrate how each nozzle geometry
+influences flow acceleration and the exit velocity distribution.
+These simulations complement the experimental measurements
+by providing a view of the flow inside the nozzles.
+
 #### Power Requirements and Flow Characteristics
 <img width="640" height="380" alt="image" src="https://github.com/user-attachments/assets/9bc75382-af58-4693-b94b-5e3f8d6f73c6" />
 <img width="640" height="380" alt="image" src="https://github.com/user-attachments/assets/6a8f7ca0-ab1b-456d-bbe2-c1dc6d1ba3e4" />
 <img width="640" height="380" alt="image" src="https://github.com/user-attachments/assets/21eff5ad-9527-455b-b2bf-3bf0df0590ae" />
-<img width="640" height="380" alt="image" src="https://github.com/user-attachments/assets/e214927e-caa4-426e-b064-db8a6eea5ebb" />
 
 The quadratic nozzle consistently required less electrical
 power than the linear and sinusoidal designs at comparable
